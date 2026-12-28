@@ -3,7 +3,7 @@ order: 0
 layout: default
 modal-id: 13
 date: 2026-11-06
-title: "First Light - Personalised Surf Forecast App"
+title: "Vibe Coding Hackathon - First Light Surf Forecast App"
 category: Product & Strategy
 img: first_light.png
 alt: First Light landing page showing a daily surf pick
@@ -11,7 +11,7 @@ project-date: November 2026 - Present
 client: Founder & Creator
 description: |
   <b>Stop checking. Start surfing.</b><br><br>
-  Surf forecasts give you charts to decode. First Light gives you one answer: which beach, what time, and how well it matches your board and the waves you like. It is live for Costa da Caparica, with a free plan and a monthly subscription.<br><br>
+  Surf forecasts give you charts to decode. First Light gives you one answer: which beach, what time, and how well it matches your board and the waves you like. I built it with AI tools at a vibe coding hackathon and have kept developing it since. It is now live for Costa da Caparica, with a free plan and a monthly subscription.<br><br>
   <b>The problem</b><br>
   Surfers compare webcams, swell charts and tide tables, then still drive from beach to beach. The data is there. The decision is missing.<br><br>
   <b>What I built</b><br>
@@ -24,6 +24,6 @@ description: |
   • <b>Beta programme:</b> Testers answer short questions about each feature after they have used it.<br>
   • <b>Privacy by design:</b> Consent is versioned, health tracking is opt-in, and people can delete their account themselves.<br><br>
   <b>Tech stack</b><br>
-  Next.js, React, TypeScript, Tailwind CSS, Supabase, Stripe, Resend, Open-Meteo and Vercel.<br><br>
+  Next.js, React, TypeScript, Tailwind CSS, Supabase, Stripe, Resend, Open-Meteo and Vercel. Built with AI tools (Claude, Grok) and GitHub.<br><br>
   <a href='https://first-light-surf-forecast.vercel.app/' target='_blank' class='btn btn-default'>Try First Light</a>
 ---
