@@ -32,7 +32,7 @@ color:
 
 # Footer settings
 footer:
-  copyright: Dr. Henry Jekyll
+  copyright: Katrin Mrotzeck
   location: Location
   social: Around the Web
   credits: Credits
@@ -40,7 +40,7 @@ footer:
 # Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, linkedin, etc.)
 social:
   - title: github
-    url: http://github.com/katrinmrotzeck
+    url: https://github.com/KatM92
   - title: linkedin
     url: https://www.linkedin.com/in/katrin-mrotzeck-674a38a0/
   - title: instagram
